@@ -456,3 +456,6 @@ img { max-width: 100%; display: block; }
 .reflect h3:first-child { margin-top: 0; }
 .reflect p { color: var(--ink); line-height: 1.75; margin-bottom: .9rem; }
 .reflect strong { color: var(--navy); }
+
+/* APA references in journal entries */
+.reflect p.ref{padding-left:2em;text-indent:-2em;font-size:.92em;word-break:break-word;}
